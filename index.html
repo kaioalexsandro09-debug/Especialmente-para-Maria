@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8dce7">
+  <title>Para Maria 💗</title>
+  <style>
+    :root{--pink:#f6c9d9;--rose:#b94f78;--deep:#71344d;--cream:#fff9fb;--ink:#563846}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:linear-gradient(180deg,#fff7fa,#fde8f0 48%,#fff8fb);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+    .top{min-height:92vh;display:grid;place-items:center;text-align:center;padding:34px 20px;position:relative;overflow:hidden}
+    .top:before,.top:after{content:"♡";position:absolute;color:#efb2c8;font-size:150px;opacity:.25}
+    .top:before{left:4%;top:9%;transform:rotate(-18deg)}.top:after{right:5%;bottom:7%;transform:rotate(16deg)}
+    .hero{max-width:760px;position:relative;z-index:1}
+    .eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--rose);font:600 12px Arial,sans-serif}
+    h1{font-size:clamp(42px,9vw,78px);line-height:1.02;color:var(--deep);margin:18px 0}
+    .hero p{font-size:clamp(17px,3vw,21px);line-height:1.7;max-width:610px;margin:0 auto 28px}
+    .button{display:inline-block;border:0;border-radius:999px;background:var(--rose);color:white;padding:14px 24px;text-decoration:none;font:600 14px Arial,sans-serif;cursor:pointer;box-shadow:0 8px 24px #b94f7833}
+    .button:hover{transform:translateY(-2px)}
+    main{max-width:900px;margin:auto;padding:0 20px 70px}
+    section{padding:54px 0;scroll-margin-top:20px}
+    h2{text-align:center;color:var(--deep);font-size:clamp(29px,5vw,42px);margin:0 0 12px}
+    .sub{text-align:center;color:#98677a;font:14px Arial,sans-serif;margin:0 0 28px}
+    .card{background:#ffffffc9;border:1px solid #f2d3df;border-radius:24px;padding:clamp(22px,5vw,38px);box-shadow:0 12px 35px #9e58701a}
+    .story p,.letter p{font-size:18px;line-height:1.85;margin:0 0 16px}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .photo{min-height:210px;border-radius:20px;border:2px dashed #e5a9bf;background:linear-gradient(145deg,#fff,#f9dce7);display:grid;place-items:center;text-align:center;padding:14px;color:#9b5d75;font:14px Arial,sans-serif;overflow:hidden}
+    .photo img{width:100%;height:100%;min-height:210px;object-fit:cover;border-radius:15px}
+    .photo input{max-width:100%;margin-top:10px;font-size:12px}
+    .note{font:13px Arial,sans-serif;color:#936779;text-align:center;margin-top:14px;line-height:1.6}
+    .letter{position:relative}
+    .letter:before{content:"♡";position:absolute;right:22px;top:12px;color:#f1bfd0;font-size:40px}
+    .signature{color:var(--rose);font-style:italic;text-align:right;font-size:21px;margin-top:24px}
+    .surprise{text-align:center}
+    #secret{display:none;margin-top:24px;padding:24px;border-radius:20px;background:#fff0f5;color:var(--deep);font-size:20px;line-height:1.7}
+    footer{text-align:center;padding:26px 15px 40px;color:#a06b80;font:13px Arial,sans-serif}
+    .floating{position:fixed;bottom:18px;right:18px;color:#d77d9e;font-size:25px;opacity:.65;pointer-events:none}
+    @media(max-width:560px){.gallery{grid-template-columns:1fr}.photo{min-height:190px}.top{min-height:85vh}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="hero">
+      <div class="eyebrow">feito com carinho, para alguém especial</div>
+      <h1>Maria,<br>isso é pra você. ♡</h1>
+      <p>Tem coisas que a gente sente tão profundamente que fica difícil explicar. Então preparei este cantinho para tentar mostrar um pouquinho do quanto você é importante pra mim.</p>
+      <a class="button" href="#nossa-historia">Entre no nosso cantinho 💗</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="nossa-historia">
+      <h2>Nossa história</h2>
+      <p class="sub">Cada lembrança tem um lugar especial.</p>
+      <div class="card story">
+        <p>Quem diria que a gente se conheceria em um jogo? No meio de tantas partidas e pessoas, nossos caminhos acabaram se encontrando — e isso virou uma das coincidências mais bonitas da minha vida.</p>
+        <p>Você apareceu em uma fase em que eu estava me perdendo nos meus próprios pensamentos e me sentindo muito sozinho. Sua companhia fez diferença e me ajudou a enxergar que eu não precisava passar por tudo sem ter alguém com quem conversar. Sou muito grato por isso, Maria.</p>
+        <p>Quero que nossa história continue sendo construída com carinho, respeito, parceria e momentos felizes. E, mesmo você sendo meu eterno <em>meio metro</em>, ocupa um espaço enorme no meu coração. ♡</p>
+      </div>
+    </section>
+
+    <section id="fotos">
+      <h2>Nossas lembranças</h2>
+      <p class="sub">Um espacinho para fotos que fazem você sorrir.</p>
+      <div class="gallery">
+        <div class="photo"><div>📷<br><strong>Foto 1</strong><br>Troque por uma foto de vocês.<br><input type="file" accept="image/*" onchange="previewPhoto(this)"></div></div>
+        <div class="photo"><div>📷<br><strong>Foto 2</strong><br>Uma lembrança especial.<br><input type="file" accept="image/*" onchange="previewPhoto(this)"></div></div>
+        <div class="photo"><div>📷<br><strong>Foto 3</strong><br>Um momento inesquecível.<br><input type="file" accept="image/*" onchange="previewPhoto(this)"></div></div>
+        <div class="photo"><div>📷<br><strong>Foto 4</strong><br>Mais um pedacinho da nossa história.<br><input type="file" accept="image/*" onchange="previewPhoto(this)"></div></div>
+      </div>
+      <p class="note">As fotos escolhidas aqui aparecem apenas neste navegador. Para que Maria também consiga vê-las pelo link, substitua os espaços das fotos pelos arquivos de imagem antes de publicar o site.</p>
+    </section>
+
+    <section id="cartinha">
+      <h2>Uma cartinha pra você</h2>
+      <p class="sub">Palavras simples, mas cheias de carinho.</p>
+      <div class="card letter">
+        <p>Meu amor,</p>
+        <p>Quero que você saiba o quanto é importante pra mim. Sua presença deixa meus dias mais especiais, e eu sou muito feliz por ter você na minha vida.</p>
+        <p>Admiro seu jeito, seu carinho e os pequenos detalhes que fazem você ser quem é. Não quero que você tenha dúvidas do quanto merece ser amada, respeitada e valorizada.</p>
+        <p>Obrigado por ter aparecido na minha vida naquele jogo e por todas as conversas e momentos que vieram depois. Talvez você nem imagine o quanto sua companhia significou para mim naquela época. Não quero colocar em você a responsabilidade pelos meus dias; só quero que saiba que sua presença trouxe leveza a muitos deles.</p>
+        <p>Quero continuar criando lembranças ao seu lado, cuidando do que temos e fazendo você se sentir especial. E sim, meio metro: mesmo pequenininha, seu carinho é gigante. ❤️</p>
+        <p>Eu te amo, Maria.</p>
+        <div class="signature">Com todo meu carinho ♡</div>
+      </div>
+    </section>
+
+    <section id="musica">
+      <h2>Nossa música 🎶</h2>
+      <p class="sub">Uma trilha sonora para este cantinho.</p>
+      <div class="card surprise">
+        <p style="font-size:18px;line-height:1.7">Harvey — Her's</p>
+        <a class="button" href="https://open.spotify.com/search/Harvey%20Her%27s" target="_blank" rel="noopener">Ouvir no Spotify ♡</a>
+        <p class="note">Toque no botão para encontrar a música e dar o play. O navegador pode bloquear a reprodução automática, então ela começa quando você tocar.</p>
+      </div>
+    </section>
+
+    <section class="surprise">
+      <h2>Uma última coisinha...</h2>
+      <p class="sub">Maria, tem uma surpresa esperando por você.</p>
+      <button class="button" onclick="showSecret()">Clique aqui, meu amor 💌</button>
+      <div id="secret">Maria, quem diria que um encontro em um jogo renderia uma história tão importante pra mim? Obrigado por ter chegado, por cada conversa e por me fazer companhia quando eu mais precisava. Você é muito especial — até mesmo com esse seu tamanho de meio metro. Que a gente ainda tenha muitas lembranças bonitas pela frente. Eu te amo! ♡</div>
+    </section>
+  </main>
+
+  <footer>Feito especialmente para Maria, com amor. ♡</footer>
+  <div class="floating">♡</div>
+  <script>
+    function showSecret(){document.getElementById('secret').style.display='block';}
+    function previewPhoto(input){
+      if(!input.files || !input.files[0]) return;
+      const file=input.files[0], reader=new FileReader();
+      reader.onload=e=>{
+        const box=input.closest('.photo');
+        box.innerHTML='';
+        const img=document.createElement('img');
+        img.src=e.target.result;
+        img.alt='Foto escolhida';
+        box.appendChild(img);
+      };
+      reader.readAsDataURL(file);
+    }
+  </script>
+</body>
+</html>
